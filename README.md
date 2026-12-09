@@ -13,7 +13,8 @@ Repozitár obsahuje prednáškové materiály k predmetu **Mikroprocesorová tec
 - Prednáška č. 7 - Sériové zbernice I2C a SPI
 - Prednáška č. 8 - Generovanie signálov PWM a PFM
 - Prednáška č. 9 - Riadenie modelárskych servopohonov
-  
+- Prednáška č.10 - Návrh a realizácia digitálnych regulátorov
+
 Materiály sú určené pre študentov študijného programu Priemyselná mechatronika v študijnom odbore Strojárstvo na Strojníckej fakulte Technickej univerzity v Košiciach.
 
 ---
